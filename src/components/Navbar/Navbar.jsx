@@ -66,9 +66,9 @@ const Navbar = () => {
 
         {
             show ?
-            <ImCross onClick={handleClick} />
+            <ImCross onClick={handleClick} className="cursor-pointer" />
             :
-            <FaBars onClick={handleClick}/>
+            <FaBars onClick={handleClick} className="cursor-pointer"/>
         }
 
        
